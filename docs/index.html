@@ -816,7 +816,7 @@ dialog.image-dialog p { font: 400 0.8125rem/1.5 var(--sans); color: var(--muted)
 <header class="site-header">
   <div class="header-inner">
     <a class="wordmark" href="https://ritabrata-chakraborty.github.io/Portfolio/">Ritabrata Chakraborty<span>Paper Brief · CSIR-CEERI</span></a>
-    <nav class="header-nav" aria-label="Page Navigation"><a href="#overview">Overview</a><a href="#detection">Detection</a><a href="#runtime">Runtime</a><a href="#citation">Citation</a></nav>
+    <nav class="header-nav" aria-label="Page Navigation"><a href="#overview">Overview</a><a href="#detection">Detection</a><a href="#runtime">Runtime</a><a href="#resources">Resources</a><a href="#citation">Citation</a></nav>
     <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme">Dark</button>
   </div>
 </header>
@@ -962,19 +962,13 @@ dialog.image-dialog p { font: 400 0.8125rem/1.5 var(--sans); color: var(--muted)
   </div>
 </section>
 
-<section id="paper" class="page-section">
+<section id="resources" class="page-section">
   <div class="wrap">
     <div class="section-heading">
       <span class="eyebrow">Materials</span>
-      <h2>Paper &amp; Code</h2>
+      <h2>Resources</h2>
     </div>
-    <div class="resources">
-      <a class="thumb" href="https://drive.google.com/file/d/14MlPYhrZaG7jGeKUAV2oOqH_XkbmXJ9A/view?usp=sharing"><img src="assets/paper-thumb-blurred.jpg" alt="Blurred preview of the first page of the paper" width="400" height="518" loading="lazy"></a>
-      <ul>
-        <li><a href="https://drive.google.com/file/d/14MlPYhrZaG7jGeKUAV2oOqH_XkbmXJ9A/view?usp=sharing">Full Paper (PDF)</a> — shared on request via Google Drive.</li>
-        <li><a href="https://github.com/Ritabrata-Chakraborty/Monocular-Vision-Based-UAV-Navigation-for-Orchard-Monitoring">GitHub Repository</a> — inference pipeline, Kalman tracking, TensorRT export scripts, and trained checkpoint.</li>
-      </ul>
-    </div>
+    <div class="resources"><a class="thumb" href="https://drive.google.com/file/d/14MlPYhrZaG7jGeKUAV2oOqH_XkbmXJ9A/view?usp=sharing"><img src="assets/paper-thumb-blurred.jpg" alt="Blurred preview of the first page of the paper" width="400" height="518" loading="lazy"></a><ul><li><a href="https://drive.google.com/file/d/14MlPYhrZaG7jGeKUAV2oOqH_XkbmXJ9A/view?usp=sharing">Full Paper (PDF)</a> — shared on request via Google Drive.</li><li><a href="https://github.com/Ritabrata-Chakraborty/Monocular-Vision-Based-UAV-Navigation-for-Orchard-Monitoring">Code &amp; Checkpoint (GitHub)</a> — inference pipeline, Kalman tracking, TensorRT export scripts, and trained model.</li></ul></div>
   </div>
 </section>
 
@@ -985,7 +979,7 @@ dialog.image-dialog p { font: 400 0.8125rem/1.5 var(--sans); color: var(--muted)
         <span class="eyebrow">Reference</span>
         <h2>Citation</h2>
       </div>
-      <button class="copy" type="button" onclick="navigator.clipboard.writeText(document.getElementById('bib').innerText).then(()=>{this.textContent='Copied';setTimeout(()=>this.textContent='Copy BibTeX',1500)})">Copy BibTeX</button>
+      <button class="copy" type="button" onclick="var pre=this.closest('section').querySelector('pre');navigator.clipboard.writeText(pre.innerText).then(function(){var b=this;b.textContent='Copied';setTimeout(function(){b.textContent='Copy BibTeX'},1500)}.bind(this))">Copy BibTeX</button>
     </div>
     <pre id="bib">@misc{kishore2026orchard,
   title  = {Path Planning of Low-Altitude UAV for Tree Canopy Tracking
@@ -998,6 +992,15 @@ dialog.image-dialog p { font: 400 0.8125rem/1.5 var(--sans); color: var(--muted)
   </div>
 </section>
 
+<section id="license" class="page-section">
+  <div class="wrap">
+    <div class="section-heading">
+      <span class="eyebrow">Terms</span>
+      <h2>License &amp; Notes</h2>
+    </div>
+    <p class="note" style="margin-top:0"><b>Non-Commercial &amp; IP Notice.</b> Code is released for non-commercial use only. The underlying method is subject to intellectual property rights (patent publication awaiting clearance); see the repository license for details.</p>
+  </div>
+</section>
 </main>
 
 <footer class="site-footer">
